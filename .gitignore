@@ -1,0 +1,405 @@
+# Pakistan Economic Health Analysis - Git Ignore File
+# Created: December 30, 2024
+# Purpose: Exclude unnecessary files from version control
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================================================
+# STATA
+# ============================================================================
+
+# Stata temporary files
+*.tmp
+*.dta~
+*.smcl
+*.gph
+*.log
+
+# Stata lock files
+*.lck
+
+# ============================================================================
+# R (if used for additional analysis)
+# ============================================================================
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# EDITORS AND IDEs
+# ============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+!*.svg
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Temporary analysis files
+temp/
+tmp/
+scratch/
+sandbox/
+
+# Large data files (keep originals, exclude processed)
+# Note: We keep the original World Bank data but exclude large processed files
+*_large.csv
+*_backup.csv
+*_temp.csv
+
+# Output files that can be regenerated
+*.png.backup
+*.pdf.backup
+*.tex.backup
+
+# Personal notes and drafts
+notes/
+drafts/
+personal/
+*.draft
+*.notes
+
+# Sensitive information
+config.ini
+secrets.txt
+api_keys.txt
+credentials/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archive files (exclude zip submissions after creation)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================================
+# STATISTICAL SOFTWARE OUTPUTS
+# ============================================================================
+
+# SPSS
+*.sav
+*.zsav
+*.por
+
+# SAS
+*.sas7bdat
+*.sas7bcat
+*.xpt
+
+# Matlab
+*.asv
+*.m~
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+
+# ============================================================================
+# SPECIFIC EXCLUSIONS FOR THIS PROJECT
+# ============================================================================
+
+# Exclude duplicate files from root directory
+/pakistan_analysis.py
+/regression_analysis.py
+/simple_analysis.py
+/pakistan_analysis.do
+/Final_Academic_Report.md
+/Pakistan_Economic_Health_Analysis_Report.md
+/Assignment_Summary.md
+/SUBMISSION_READY.md
+/*.csv
+/*.png
+/WorldBank_Pakistan.zip
+
+# Exclude virtual environment if created in project
+/venv/
+/.venv/
+
+# Exclude any IDE-specific files
+/.idea/
+/.vscode/
+
+# ============================================================================
+# KEEP THESE FILES (EXPLICIT INCLUSIONS)
+# ============================================================================
+
+# Force include important files even if they match patterns above
+!README.md
+!SUBMISSION_GUIDE.md
+!FINAL_CHECKLIST.md
+!requirements.txt
+!01_Data/WorldBank_Pakistan/*.csv
+!03_Output/data/*.csv
+!05_Visualizations/final/*.png
+
+# ============================================================================
+# END OF .GITIGNORE
+# ============================================================================
