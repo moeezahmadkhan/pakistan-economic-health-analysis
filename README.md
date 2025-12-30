@@ -1,5 +1,47 @@
 
- 🔬 How We Did The Analysis 
+## 🚀 Quick Start Guide
+
+### 📋 Prerequisites
+- Python 3.8 or higher
+- Git (for cloning the repository)
+
+### 💻 Installation
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/moeezahmadkhan/pakistan-economic-health-analysis.git
+cd pakistan-economic-health-analysis
+```
+
+2. **Create a virtual environment (recommended):**
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+3. **Install required packages:**
+```bash
+pip install -r requirements.txt
+```
+
+4. **Run the analysis:**
+```bash
+python 02_Code/run_analysis.py
+```
+
+### 📦 Dependencies
+This project uses the following main libraries:
+- **pandas** (2.3.3) - Data manipulation and analysis
+- **numpy** (2.4.0) - Numerical computing
+- **statsmodels** (0.14.6) - Statistical modeling and econometrics
+- **matplotlib** (3.10.8) & **seaborn** (0.13.2) - Data visualization
+- **scipy** (1.16.3) - Scientific computing
+
+*See `requirements.txt` for complete list with exact versions.*
+
+---
+
+## 🔬 How We Did The Analysis 
 
 ### Step 1: Gather the Data 📚
 - Downloaded official World Bank data for Pakistan
